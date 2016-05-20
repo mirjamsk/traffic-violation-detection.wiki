@@ -1,10 +1,211 @@
 ### Video descriptions: 
 + IMG_5108.mov
- + llsl
+ + non violation and violation video između P1 i P2.
+ + u MATLABU radi
 
 + IMG_5112.mov
- + slsls
+ + non vilation između P1 i P2
+ + P1 bike koji skreće desno
+ + non violation izmešu P2 i P3
+ + P3 bike i auto
+ + detects non violation između P1 i P2
+ + ostale situacije -> bučkuriš sa bounding boxovima
 + IMG_5114_maybe.mov
+ + P1 motor i P2 auto
+ + P2 auto nestaje iza parkiranog auta
+ + P1 motor skreće i predugo je iza auto, pa mu se bb izgubi
+ + 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 + IMG_6908_01.mov
 + IMG_6908_02.mov
 + IMG_6910.mov
