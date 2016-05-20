@@ -14,7 +14,8 @@
  + P1 motor i P2 auto
  + P2 auto nestaje iza parkiranog auta
  + P1 motor skreće i predugo je iza auto, pa mu se bb izgubi
- + 
+ + Auto 5, motor 6 -> detektira non violation, a violation je
+ + zbog veličine auta prioriteta P3 čiji je uzrok kut snimanja i pozicija kamere (odnosno nedostatak resursa) dolazi do       zaklanjanja svih objekata na sceni, što dovodi do spajanja svih objekata u jedan bb
 
 
 
